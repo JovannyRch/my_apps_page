@@ -4,13 +4,13 @@ import PolicyLayout from '../../layouts/PolicyLayout.astro';
 
 <PolicyLayout
   appName="Brevete Perú: Simulacro"
-  lastUpdated="28 de noviembre de 2026"
+  lastUpdated="4 de diciembre de 2026"
   description="App de práctica para el examen de conocimientos de la licencia de conducir A-I en Perú. Esta política describe qué datos usa, para qué y con quién se comparten."
 >
-  <div class="callout callout-info">
-    <strong>Resumen:</strong> tu avance se guarda solo en tu teléfono. La app crea una cuenta
-    anónima para enviar reportes de preguntas, muestra anuncios de Google AdMob y procesa las
-    compras con Google Play. Esta app no representa al Ministerio de Transportes y
+  <div class="callout callout-ok">
+    <strong>Resumen:</strong> la app no tiene cuentas de usuario ni servidores propios. Tu
+    avance se guarda solo en tu teléfono. Los únicos servicios externos son Google AdMob
+    (anuncios) y Google Play (compras). Esta app no representa al Ministerio de Transportes y
     Comunicaciones (MTC) ni a ninguna entidad del Estado.
   </div>
 
@@ -33,23 +33,12 @@ import PolicyLayout from '../../layouts/PolicyLayout.astro';
   </ul>
   <p>Si desinstalas la app o borras sus datos, esta información se elimina.</p>
 
-  <h2 id="cuenta">Cuenta anónima</h2>
-  <p>
-    Al abrir la app se crea una cuenta anónima en Supabase, nuestro proveedor de base de datos.
-    Esa cuenta tiene un identificador aleatorio y no incluye tu nombre ni tu correo. Sirve para
-    enviar reportes de preguntas.
-  </p>
-  <p>
-    Si lo decides, puedes vincular un correo electrónico a la cuenta desde la sección Cuenta. En
-    ese caso guardamos ese correo para identificarte al iniciar sesión.
-  </p>
-
   <h2 id="reportes">Reportes de preguntas</h2>
   <p>
-    Si reportas una pregunta, enviamos: el número y el texto de la pregunta, el motivo que
-    elegiste, el comentario que escribas (opcional), la pantalla desde donde reportaste, la
-    versión de la app, el sistema operativo y el identificador de tu cuenta. Usamos los reportes
-    solo para corregir el contenido. No escribas datos personales en el comentario.
+    Si reportas una pregunta, la app abre tu aplicación de correo con un mensaje ya redactado:
+    el número y el texto de la pregunta, el motivo que elegiste, la pantalla desde donde
+    reportaste y tu comentario. Tú decides si lo envías. Si lo envías, recibiremos ese mensaje y
+    tu dirección de correo, y los usamos solo para corregir el contenido y responderte.
   </p>
 
   <h2 id="anuncios">Anuncios</h2>
@@ -76,20 +65,18 @@ import PolicyLayout from '../../layouts/PolicyLayout.astro';
 
   <h2 id="terceros">Con quién se comparten los datos</h2>
   <ul>
-    <li><strong>Supabase:</strong> cuenta anónima, correo (si lo vinculas) y reportes.</li>
-    <li><strong>Google (AdMob y Google Play):</strong> anuncios y compras, según sus propias políticas.</li>
+    <li>
+      <strong>Google (AdMob y Google Play):</strong> anuncios y compras, según sus propias
+      políticas. Google puede procesar estos datos en servidores ubicados fuera del Perú.
+    </li>
   </ul>
-  <p>
-    No vendemos tus datos. Supabase y Google pueden procesar estos datos en servidores ubicados
-    fuera del Perú.
-  </p>
+  <p>No vendemos tus datos.</p>
 
   <h2 id="conservacion">Conservación y eliminación</h2>
   <p>
-    Los reportes y la cuenta se conservan mientras la app esté activa o hasta que pidas
-    eliminarlos. Para eliminar tu cuenta y los datos asociados, escribe a
-    <a href="mailto:jovannyrch@gmail.com">jovannyrch@gmail.com</a> indicando el identificador
-    que aparece en la sección Cuenta de la app.
+    No guardamos datos tuyos en servidores propios. Para borrar tu avance, borra los datos de la
+    app o desinstálala. Si nos enviaste un reporte por correo y quieres que lo eliminemos,
+    escríbenos a <a href="mailto:jovannyrch@gmail.com">jovannyrch@gmail.com</a>.
   </p>
 
   <h2 id="menores">Menores de edad</h2>
@@ -100,8 +87,8 @@ import PolicyLayout from '../../layouts/PolicyLayout.astro';
 
   <h2 id="derechos">Tus derechos</h2>
   <p>
-    Puedes pedir acceso, corrección o eliminación de tus datos escribiendo a
-    <a href="mailto:jovannyrch@gmail.com">jovannyrch@gmail.com</a>.
+    Puedes pedir acceso, corrección o eliminación de los datos que tengamos sobre ti escribiendo
+    a <a href="mailto:jovannyrch@gmail.com">jovannyrch@gmail.com</a>.
   </p>
 
   <h2 id="cambios">Cambios</h2>
@@ -112,7 +99,7 @@ import PolicyLayout from '../../layouts/PolicyLayout.astro';
   <div class="divider"></div>
   <p style="font-size: 0.8125rem; color: var(--muted);">
     <strong>Plataforma de distribución:</strong> Google Play Store ·
-    <strong>Versión del documento:</strong> 1.0 ·
+    <strong>Versión del documento:</strong> 1.1 ·
     © {new Date().getFullYear()} JovaSoft
   </p>
 </PolicyLayout>
